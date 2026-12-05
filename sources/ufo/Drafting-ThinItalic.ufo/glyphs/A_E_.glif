@@ -2,6 +2,7 @@
 <glyph name="AE" format="2">
   <advance width="1200"/>
   <unicode hex="00C6"/>
+  <anchor x="940.64192139738" y="1286.05676855895" name="top"/>
   <outline>
     <contour>
       <point x="280.224609375" y="1300.0" type="line"/>

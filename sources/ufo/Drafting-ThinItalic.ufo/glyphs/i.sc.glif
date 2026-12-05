@@ -1,6 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="i.sc" format="2">
   <advance width="1200"/>
+  <anchor x="551" y="0" name="ogonek"/>
+  <anchor x="695.85" y="1020" name="top"/>
   <outline>
     <contour>
       <point x="70.0" y="0.0" type="line"/>

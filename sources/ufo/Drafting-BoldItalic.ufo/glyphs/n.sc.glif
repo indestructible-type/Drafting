@@ -1,6 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="n.sc" format="2">
   <advance width="1200"/>
+  <anchor x="512.73" y="20" name="bottom"/>
+  <anchor x="745.93" y="1020" name="top"/>
   <outline>
     <contour>
       <point x="277.608398438" y="780.0" type="line"/>

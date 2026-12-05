@@ -1,6 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="tildecomb" format="2">
   <advance width="0" /><unicode hex="0303" />
+  <anchor x="-586" y="920" name="_top"/>
   <outline>
     <contour>
       <point x="-992.0" y="1075.0" type="curve" />

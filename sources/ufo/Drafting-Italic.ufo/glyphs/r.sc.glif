@@ -1,6 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="r.sc" format="2">
   <advance width="1200"/>
+  <anchor x="866.09" y="-2" name="bottom"/>
+  <anchor x="715.85" y="1020" name="top"/>
   <outline>
     <contour>
       <point x="673.110351562" y="460.0" type="curve"/>

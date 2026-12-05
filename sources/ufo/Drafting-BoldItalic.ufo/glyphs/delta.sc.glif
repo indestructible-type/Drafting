@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="delta.sc" format="2">
+  <advance width="1200" />
+  <outline>
+    <contour>
+      <point x="219.073242188" y="0.0" type="line" />
+      <point x="709.95117579" y="850.0" type="line" />
+      <point x="659.95117579" y="850.0" type="line" />
+      <point x="821.073242188" y="0.0" type="line" />
+      <point x="1103.07324219" y="0.0" type="line" />
+      <point x="869.92676251" y="1020.0" type="line" />
+      <point x="569.92676251" y="1020.0" type="line" />
+      <point x="-62.9267578125" y="0.0" type="line" />
+    </contour>
+    <contour>
+      <point x="199.62844775" y="230.0" type="line" />
+      <point x="159.073242188" y="0.0" type="line" />
+      <point x="882.073242188" y="0.0" type="line" />
+      <point x="922.62844775" y="230.0" type="line" />
+    </contour>
+  </outline>
+</glyph>

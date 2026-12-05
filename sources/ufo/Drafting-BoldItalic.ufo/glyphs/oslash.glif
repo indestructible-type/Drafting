@@ -2,6 +2,7 @@
 <glyph name="oslash" format="2">
   <advance width="1200"/>
   <unicode hex="00F8"/>
+  <anchor x="759.592539098377" y="956.443959243086" name="top"/>
   <outline>
     <contour>
       <point x="934.5" y="1040.0" type="line"/>

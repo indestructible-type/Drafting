@@ -3,7 +3,31 @@
   <advance width="1200"/>
   <unicode hex="0140"/>
   <outline>
-    <component base="l"/>
-    <component base="periodcentered" xOffset="425.0" yOffset="134.0"/>
+    <contour>
+      <point x="180.0" y="0.0" type="line" />
+      <point x="1090.0" y="0.0" type="line" />
+      <point x="1090.0" y="130.0" type="line" />
+      <point x="709.0" y="130.0" type="line" />
+      <point x="709.0" y="1330.0" type="line" />
+      <point x="240.0" y="1330.0" type="line" />
+      <point x="240.0" y="1190.0" type="line" />
+      <point x="540.0" y="1190.0" type="line" />
+      <point x="540.0" y="130.0" type="line" />
+      <point x="180.0" y="130.0" type="line" />
+    </contour>
+    <contour>
+      <point x="913.0" y="810.0" type="curve" smooth="yes" />
+      <point x="913.0" y="744.0" />
+      <point x="963.0" y="698.0" />
+      <point x="1029.0" y="698.0" type="curve" smooth="yes" />
+      <point x="1095.0" y="698.0" />
+      <point x="1137.0" y="744.0" />
+      <point x="1137.0" y="810.0" type="curve" smooth="yes" />
+      <point x="1137.0" y="876.0" />
+      <point x="1091.0" y="922.0" />
+      <point x="1025.0" y="922.0" type="curve" smooth="yes" />
+      <point x="959.0" y="922.0" />
+      <point x="913.0" y="876.0" />
+    </contour>
   </outline>
 </glyph>

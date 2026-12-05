@@ -2,6 +2,7 @@
 <glyph name="jdotless" format="2">
   <advance width="1200"/>
   <unicode hex="0237"/>
+  <anchor x="716" y="920" name="top"/>
   <outline>
     <contour>
       <point x="394.0" y="-400.0" type="line"/>

@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="florin.sc" format="2">
+  <advance width="1200" />
+  <outline>
+    <contour>
+      <point x="853.922509841" y="640.0" type="line" />
+      <point x="513.106160805" y="590.0" type="line" />
+      <point x="548.371556947" y="790.0" type="line" />
+      <point x="930.371556947" y="790.0" type="line" />
+      <point x="950.395970227" y="620.0" type="line" />
+      <point x="1169.39597023" y="620.0" type="line" />
+      <point x="1219.92676251" y="1020.0" type="line" />
+      <point x="199.92676251" y="1020.0" type="line" />
+      <point x="159.371556947" y="790.0" type="line" />
+      <point x="279.371556947" y="790.0" type="line" />
+      <point x="162.99574968" y="130.0" type="line" />
+      <point x="431.99574968" y="130.0" type="line" />
+      <point x="480.485669374" y="405.0" type="line" />
+      <point x="803.669320339" y="355.0" type="line" />
+    </contour>
+    <contour>
+      <point x="18.33438566" y="-180.0" type="line" />
+      <point x="-39.66561434" y="-180.0" />
+      <point x="-132.796186076" y="-90.0" />
+      <point x="-165.979837041" y="-40.0" type="curve" />
+      <point x="-332.711369584" y="-271.0" type="line" />
+      <point x="-275.344067655" y="-371.0" />
+      <point x="-170.98408971" y="-420.0" />
+      <point x="-23.9840897101" y="-420.0" type="curve" />
+    </contour>
+    <contour>
+      <point x="431.99574968" y="130.0" type="line" />
+      <point x="162.99574968" y="130.0" type="line" />
+      <point x="143.599781802" y="20.0" type="line" smooth="yes" />
+      <point x="116.621753753" y="-133" />
+      <point x="96.33438566" y="-180.0" />
+      <point x="18.33438566" y="-180.0" type="curve" />
+      <point x="-23.9840897101" y="-420.0" type="line" />
+      <point x="253.01591029" y="-420.0" />
+      <point x="370.223344547" y="-226.0" />
+      <point x="413.599781802" y="20.0" type="curve" smooth="yes" />
+    </contour>
+  </outline>
+</glyph>

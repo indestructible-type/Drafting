@@ -3,7 +3,35 @@
   <advance width="1200"/>
   <unicode hex="013F"/>
   <outline>
-    <component base="L"/>
-    <component base="periodcentered" xScale="0.3" yScale="0.3" xOffset="565.0" yOffset="607.2"/>
+    <contour>
+      <point x="1097.97949219" y="550.0" type="line" />
+      <point x="970.290039062" y="30.0" type="line" />
+      <point x="240.290039062" y="30.0" type="line" />
+      <point x="458.935546875" y="1270.0" type="line" />
+      <point x="762.935546875" y="1270.0" type="line" />
+      <point x="768.224609375" y="1300.0" type="line" />
+      <point x="239.224609375" y="1300.0" type="line" />
+      <point x="233.935546875" y="1270.0" type="line" />
+      <point x="423.935546875" y="1270.0" type="line" />
+      <point x="205.290039062" y="30.0" type="line" />
+      <point x="-4.7099609375" y="30.0" type="line" />
+      <point x="-10.0" y="0.0" type="line" />
+      <point x="1000.0" y="0.0" type="line" />
+      <point x="1116.97949219" y="550.0" type="line" />
+    </contour>
+    <contour>
+      <point x="732.4" y="810.0" type="curve" smooth="yes" />
+      <point x="732.4" y="790.2" />
+      <point x="747.4" y="776.4000000000001" />
+      <point x="767.2" y="776.4000000000001" type="curve" smooth="yes" />
+      <point x="787.0" y="776.4000000000001" />
+      <point x="799.6" y="790.2" />
+      <point x="799.6" y="810.0" type="curve" smooth="yes" />
+      <point x="799.6" y="829.8000000000001" />
+      <point x="785.8" y="843.6" />
+      <point x="766.0" y="843.6" type="curve" smooth="yes" />
+      <point x="746.2" y="843.6" />
+      <point x="732.4" y="829.8000000000001" />
+    </contour>
   </outline>
 </glyph>

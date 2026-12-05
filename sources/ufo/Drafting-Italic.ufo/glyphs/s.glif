@@ -2,6 +2,9 @@
 <glyph name="s" format="2">
   <advance width="1200"/>
   <unicode hex="0073"/>
+  <anchor x="550" y="-2" name="bottom"/>
+  <anchor x="640" y="0" name="cedilla"/>
+  <anchor x="706" y="920" name="top"/>
   <outline>
     <contour>
       <point x="1043.0" y="779.0" type="line"/>

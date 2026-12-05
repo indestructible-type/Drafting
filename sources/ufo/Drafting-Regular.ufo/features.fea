@@ -186,6 +186,11 @@ lookup smcpLowercasetoSmallCapitalsinLatinlookup0 {
     sub \acaron by \acaron.sc ;
     sub \ucaron by \ucaron.sc ;
     sub \etilde by \etilde.sc ;
+    sub \mugreek by \mugreek.sc ;
+    sub \florin by \florin.sc ;
+    sub \informationsource by \informationsource.sc ;
+    sub \pi by \pi.sc ;
+    sub \mu by \mu.sc ;
 } smcpLowercasetoSmallCapitalsinLatinlookup0;
 
 lookup c2scCapitalstoSmallCapitalsinLatinlookup0 {
@@ -326,6 +331,9 @@ lookup c2scCapitalstoSmallCapitalsinLatinlookup0 {
     sub \Acaron by \acaron.sc ;
     sub \Ucaron by \ucaron.sc ;
     sub \Etilde by \etilde.sc ;
+    sub \Ohm by \ohm.sc ;
+    sub \Delta by \delta.sc ;
+    sub \Omega by \omega.sc ;
 } c2scCapitalstoSmallCapitalsinLatinlookup0;
 
 lookup ss01StyleSet1inLatinlookup0 {
@@ -431,6 +439,14 @@ feature ss02 {
 
 feature smcp {
 
+ script DFLT;
+     language dflt ;
+      lookup smcpLowercasetoSmallCapitalsinLatinlookup0;
+
+ script grek;
+     language dflt ;
+      lookup smcpLowercasetoSmallCapitalsinLatinlookup0;
+
  script latn;
      language dflt ;
       lookup smcpLowercasetoSmallCapitalsinLatinlookup0;
@@ -447,6 +463,14 @@ feature smcp {
 } smcp;
 
 feature c2sc {
+
+ script DFLT;
+     language dflt ;
+      lookup c2scCapitalstoSmallCapitalsinLatinlookup0;
+
+ script grek;
+     language dflt ;
+      lookup c2scCapitalstoSmallCapitalsinLatinlookup0;
 
  script latn;
      language dflt ;

@@ -1,6 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="h.sc" format="2">
   <advance width="1200"/>
+  <anchor x="610" y="1020" name="top"/>
   <outline>
     <contour>
       <point x="946.0" y="520.0" type="line"/>

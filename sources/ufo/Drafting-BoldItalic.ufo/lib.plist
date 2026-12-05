@@ -1086,6 +1086,14 @@
       <string>zacute.sc</string>
       <string>zcaron.sc</string>
       <string>zdotaccent.sc</string>
+      <string>delta.sc</string>
+      <string>florin.sc</string>
+      <string>informationsource.sc</string>
+      <string>mu.sc</string>
+      <string>mugreek.sc</string>
+      <string>ohm.sc</string>
+      <string>omega.sc</string>
+      <string>pi.sc</string>
       <string>zero.alt</string>
     </array>
     <key>public.openTypeCategories</key>

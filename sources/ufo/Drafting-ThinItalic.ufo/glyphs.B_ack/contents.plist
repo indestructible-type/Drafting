@@ -18,16 +18,32 @@
     <string>brokenbar.glif</string>
     <key>d</key>
     <string>d.glif</string>
+    <key>delta.sc</key>
+    <string>delta.sc.glif</string>
     <key>e</key>
     <string>e.glif</string>
     <key>f</key>
     <string>f.glif</string>
+    <key>florin.sc</key>
+    <string>florin.sc.glif</string>
+    <key>informationsource.sc</key>
+    <string>informationsource.sc.glif</string>
+    <key>mu.sc</key>
+    <string>mu.sc.glif</string>
+    <key>mugreek.sc</key>
+    <string>mugreek.sc.glif</string>
     <key>numero</key>
     <string>numero.glif</string>
+    <key>ohm.sc</key>
+    <string>ohm.sc.glif</string>
+    <key>omega.sc</key>
+    <string>omega.sc.glif</string>
     <key>percent</key>
     <string>percent.glif</string>
     <key>peso</key>
     <string>peso.glif</string>
+    <key>pi.sc</key>
+    <string>pi.sc.glif</string>
     <key>q</key>
     <string>q.glif</string>
     <key>rupeeIndian</key>

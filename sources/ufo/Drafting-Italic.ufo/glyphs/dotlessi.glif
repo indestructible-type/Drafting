@@ -2,6 +2,8 @@
 <glyph name="dotlessi" format="2">
   <advance width="1200"/>
   <unicode hex="0131"/>
+  <anchor x="745" y="10" name="ogonek"/>
+  <anchor x="686" y="920" name="top"/>
   <outline>
     <contour>
       <point x="588.0" y="800.0" type="line"/>

@@ -23,11 +23,10 @@ fixed smallcaps bold placement in italics; updated metadata for Google Fonts; ad
 
 Features
 --------
-- Serifs that make room for their neighbours (`calt`)
+- Automatic san serif glyphs alternatives in crowded contexts (`calt`)
 - Typewriter-style 0 and 1 (`ss02`)
-- Sans serif b and h (`ss01`)
 - Small caps (`smcp`, `c2sc`)
-- Superscript numbers, ©, ® and ℗ (`sups`)
+- Superscript numbers and copyright symbols (`sups`)
 - Subscript numbers (`subs`)
 
 Building

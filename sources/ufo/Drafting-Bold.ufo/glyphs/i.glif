@@ -2,6 +2,7 @@
 <glyph name="i" format="2">
   <advance width="1200"/>
   <unicode hex="0069"/>
+  <anchor x="775" y="0" name="ogonek"/>
   <outline>
     <contour>
       <point x="410.0" y="1255.0" type="curve" smooth="yes"/>

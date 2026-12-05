@@ -22,18 +22,32 @@
     <string>clockwiseG_appedC_ircleA_rrow.glif</string>
     <key>colonsign</key>
     <string>colonsign.glif</string>
+    <key>delta.sc</key>
+    <string>delta.sc.glif</string>
     <key>e</key>
     <string>e.glif</string>
+    <key>florin.sc</key>
+    <string>florin.sc.glif</string>
     <key>gear</key>
     <string>gear.glif</string>
     <key>h</key>
     <string>h.glif</string>
+    <key>informationsource.sc</key>
+    <string>informationsource.sc.glif</string>
     <key>k</key>
     <string>k.glif</string>
+    <key>mu.sc</key>
+    <string>mu.sc.glif</string>
+    <key>mugreek.sc</key>
+    <string>mugreek.sc.glif</string>
     <key>naira</key>
     <string>naira.glif</string>
     <key>napostrophe.sc</key>
     <string>napostrophe.sc.glif</string>
+    <key>ohm.sc</key>
+    <string>ohm.sc.glif</string>
+    <key>omega.sc</key>
+    <string>omega.sc.glif</string>
     <key>one</key>
     <string>one.glif</string>
     <key>p</key>
@@ -42,6 +56,8 @@
     <string>percent.glif</string>
     <key>peso</key>
     <string>peso.glif</string>
+    <key>pi.sc</key>
+    <string>pi.sc.glif</string>
     <key>question</key>
     <string>question.glif</string>
     <key>r</key>

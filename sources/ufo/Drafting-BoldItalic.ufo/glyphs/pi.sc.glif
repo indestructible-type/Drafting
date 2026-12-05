@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="pi.sc" format="2">
+  <advance width="1200" />
+  <outline>
+    <contour>
+      <point x="843.898096561" y="810.0" type="line" />
+      <point x="741.62844775" y="230.0" type="line" />
+      <point x="602.62844775" y="230.0" type="line" />
+      <point x="562.073242188" y="0.0" type="line" />
+      <point x="1080.07324219" y="0.0" type="line" />
+      <point x="1120.62844775" y="230.0" type="line" />
+      <point x="1000.62844775" y="230.0" type="line" />
+      <point x="1099.37155695" y="790.0" type="line" />
+      <point x="1219.37155695" y="790.0" type="line" />
+      <point x="1259.92676251" y="1020.0" type="line" />
+      <point x="139.92676251" y="1020.0" type="line" />
+      <point x="99.3715569472" y="790.0" type="line" />
+      <point x="219.371556947" y="790.0" type="line" />
+      <point x="120.62844775" y="230.0" type="line" />
+      <point x="0.628447750447" y="230.0" type="line" />
+      <point x="-39.9267578125" y="0.0" type="line" />
+      <point x="478.073242188" y="0.0" type="line" />
+      <point x="518.62844775" y="230.0" type="line" />
+      <point x="379.62844775" y="230.0" type="line" />
+      <point x="481.898096561" y="810.0" type="line" />
+    </contour>
+  </outline>
+</glyph>
